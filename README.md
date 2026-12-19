@@ -1,14 +1,8 @@
-<!-- ============================================================
-  TODO before publishing — replace these placeholders:
-  1. https://your-portfolio-link.vercel.app  -> your real portfolio URL
-  2. https://linkedin.com/in/your-username   -> your real LinkedIn URL
-  3. your.email@example.com                  -> your real email
-  4. Project links pointing to your profile  -> the actual repo / live URLs
-============================================================ -->
+
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:3D59A1,100:7AA2F7&height=190&section=header&text=Ruhaan%20Kapoor&fontSize=54&fontColor=C0CAF5&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%7C%20Aspiring%20AI%20Engineer&descSize=18&descAlignY=58&descColor=C0CAF5" alt="Ruhaan Kapoor banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:3D59A1,100:7AA2F7&height=190&section=header&text=Ruhaan%20&fontSize=54&fontColor=C0CAF5&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%7C%20Aspiring%20AI%20Engineer&descSize=18&descAlignY=58&descColor=C0CAF5" alt="Ruhaan Kapoor banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Building+scalable+web+apps+with+Next.js+%26+TypeScript;Engineering+autonomous+AI+agents+with+Python+%26+LangGraph;Exploring+backend+systems%2C+ML+%26+post-quantum+cryptography" alt="Typing SVG" />
