@@ -192,10 +192,10 @@ I'm open to **internships** and select **web engineering projects**. If you're b
 
 <div align="center">
 
-<a href="https://your-portfolio-link.vercel.app">
+<a href="https://portfolio-ruhaan.vercel.app/">
   <img src="https://img.shields.io/badge/View_Portfolio-7AA2F7?style=for-the-badge&logo=vercel&logoColor=1A1B27" alt="View Portfolio" />
 </a>
-<a href="mailto:your.email@example.com">
+<a href="mailto:ruhaankapoor07@gmail.com">
   <img src="https://img.shields.io/badge/Say_Hello-7AA2F7?style=for-the-badge&logo=gmail&logoColor=1A1B27" alt="Say Hello" />
 </a>
 
