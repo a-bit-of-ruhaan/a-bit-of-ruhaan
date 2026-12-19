@@ -179,7 +179,7 @@ const ruhaan = {
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=a-bit-of-ruhaan&bg_color=1A1B27&color=7AA2F7&line=7AA2F7&point=C0CAF5&area=true&area_color=3D59A1&hide_border=true&radius=8" alt="Contribution Activity Graph" width="100%" />
+
 
 </div>
 
