@@ -23,13 +23,13 @@
 
 <br /><br />
 
-<a href="https://your-portfolio-link.vercel.app">
+<a href="https://portfolio-ruhaan.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=vercel&logoColor=7AA2F7" alt="Portfolio" />
 </a>
-<a href="https://linkedin.com/in/your-username">
+<a href="linkedin.com/in/ruhaan-kapoor-6b78b1416?utm_source=share_via&utm_content=profile&utm_medium=member_android">
   <img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" />
 </a>
-<a href="mailto:your.email@example.com">
+<a href="mailto:ruhaankapoor07@gmail.com">
   <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=7AA2F7" alt="Email" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=a-bit-of-ruhaan&label=PROFILE%20VIEWS&color=7AA2F7&labelColor=1A1B27&style=for-the-badge" alt="Profile Views" />
@@ -64,7 +64,7 @@ const ruhaan = {
 <table width="100%">
   <tr>
     <td colspan="2" valign="top">
-      <h3>🤖 <a href="https://github.com/a-bit-of-ruhaan">Autonomous GitHub Repo Maintainer</a></h3>
+      <h3>🤖 <a href="https://github.com/a-bit-of-ruhaan/new_throwaway_repo">Autonomous GitHub Repo Maintainer</a></h3>
       <em>Flagship AI Agent</em><br /><br />
       An autonomous engineering agent that executes repository code in sandboxed environments, synthesizes fixes, opens automated Pull Requests, and dispatches real-time status updates via Discord.<br /><br />
       <img src="https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
@@ -75,7 +75,7 @@ const ruhaan = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎧 <a href="https://github.com/a-bit-of-ruhaan">Freakuency</a></h3>
+      <h3>🎧 <a href="https://freakuency-sigma.vercel.app/">Freakuency</a></h3>
       Responsive, performance-focused web application with a modular component architecture, deployed for low-latency global delivery.<br /><br />
       <img src="https://img.shields.io/badge/React-1A1B27?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/TypeScript-1A1B27?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
@@ -83,7 +83,7 @@ const ruhaan = {
       <img src="https://img.shields.io/badge/Vercel-1A1B27?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://your-portfolio-link.vercel.app">Developer Portfolio</a></h3>
+      <h3>🌐 <a href="https://portfolio-ruhaan.vercel.app/">Developer Portfolio</a></h3>
       Minimalist personal site showcasing engineering case studies, technical writing, and live production deployments.<br /><br />
       <img src="https://img.shields.io/badge/Next.js-1A1B27?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
       <img src="https://img.shields.io/badge/React-1A1B27?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
