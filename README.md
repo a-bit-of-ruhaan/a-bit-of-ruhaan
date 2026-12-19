@@ -170,8 +170,7 @@ const ruhaan = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=a-bit-of-ruhaan&show_icons=true&hide_border=false&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&icon_color=7AA2F7&border_color=292E42&border_radius=8" alt="Ruhaan's GitHub Stats" />
-&nbsp;
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-bit-of-ruhaan&layout=compact&langs_count=6&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&border_color=292E42&border_radius=8" alt="Top Languages" />
 
 <br />
